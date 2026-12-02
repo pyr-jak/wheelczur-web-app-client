@@ -1,0 +1,26 @@
+WHEELCZUR - COMPLETE WEB APPLICATION
+
+1. Extract ALL files from this ZIP to a new folder.
+2. Double-click START_HERE.bat inside that extracted folder.
+   Python 3.10-3.13 must be installed.
+3. The browser opens the setup page at http://127.0.0.1:8765/.
+4. Click "Przygotuj / aktualizuj CPU" or "Przygotuj / aktualizuj CUDA".
+   Installation needs internet. CUDA requires an NVIDIA GPU and driver.
+5. Click "Uruchom aplikacje na CPU/GPU", then "Otworz aplikacje".
+6. Upload an MP4 and click "Analizuj nagranie".
+
+Included in this ZIP:
+- Complete website: upload page, setup page, styles and JavaScript.
+- Python web server and the original tracking/prediction program.
+- CPU/CUDA installation buttons and tracker-model download/check button.
+- Your original trained prediction model in models/model__001/.
+- YOLOX-Tiny and RTMPose ONNX tracker weights.
+- Original training data, example videos, documentation and tests.
+
+NEW MODEL:
+Paste a complete model__002 (or model_V002) folder into models/.
+It must contain front_model.joblib, hind_model.joblib and metadata.json.
+Every new upload automatically uses the highest-numbered complete version.
+See WEB-START.md for full instructions.
+
+Keep the terminal window open while using the app.

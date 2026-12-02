@@ -1,0 +1,42 @@
+{
+  "fps": 25.0,
+  "frames": 681,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "direction": -1,
+  "direction_counts": {
+    "-1": 551,
+    "0": 92
+  },
+  "flipped": true,
+  "source_camera_side": "left",
+  "normalized_camera_side": "right",
+  "normalized_direction": "right",
+  "canvas_size": [
+    640,
+    640
+  ],
+  "dog_longest_bbox_side_px": 480.0,
+  "coordinate_system": "normalized pixels; origin top-left; x right, y down",
+  "near_side_policy": "side-view geometry, fixed right AP-10K limbs after mirroring; no far-side fallback",
+  "valid_frames": {
+    "front": 455,
+    "hind": 499
+  },
+  "frame_status_counts": {
+    "detected": 528,
+    "ambiguous_dogs": 18,
+    "uncertain_normalized_pose": 23,
+    "target_lost": 1,
+    "not_side_view": 92,
+    "no_dog": 19
+  },
+  "outputs": {
+    "normalized": "normalized.mp4",
+    "overlay": "tracking.mp4",
+    "front": "front.csv",
+    "hind": "hind.csv"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "package": "Wheelczur FULL WEB APP",
+  "files": {
+    ".gitignore": {
+      "bytes": 211,
+      "sha256": "00ff7b53498da01389236474e01d88b6dbe6f793d8a164d33e0d18ed69baaa66"
+    },
+    "AKTUALIZACJA_OCENA.txt": {
+      "bytes": 1790,
+      "sha256": "007bef6eb900e1eeb3a4e58edec18b89c4081c509356c6bb554dda390af18894"
+    },
+    "Audyt.pdf": {
+      "bytes": 113326,
+      "sha256": "b1f6e9b6f617cac4d0dbc9c63549303bd0bfbbda9a4cbd4c715b04e63ce4b392"
+    },
+    "Dokumentacja_Wheelczur_YOLOX_RTMPose_03.pdf": {
+      "bytes": 680796,
+      "sha256": "0b7cfbafe7ecbe52dd03c4756f82d9be2e163a90cd5e83b1cfdb797cfc61f3d7"
+    },
+    "README.md": {
+      "bytes": 21099,
+      "sha256": "bf7757d8d2a2da5ffc2ed7cb241d11c4de00e41666910769146488782032a472"
+    },
+    "START_HERE.bat": {
+      "bytes": 293,
+      "sha256": "f71328c299ed2a2ac1d64786a1efa3ec3111696fd54130f46ff70a45bd6aaa08"
+    },
+    "START_HERE.txt": {
+      "bytes": 1262,
+      "sha256": "66da34b0a255e90662d515ad09aaa2e79381c6f79f06a6766cbbd8ee011dde76"
+    },
+    "Start-Wheelczur.bat": {
+      "bytes": 293,
+      "sha256": "f71328c299ed2a2ac1d64786a1efa3ec3111696fd54130f46ff70a45bd6aaa08"
+    },
+    "WEB-START.md": {
+      "bytes": 4045,
+      "sha256": "3a0b7e95bf2121a6f52f8c87a5a2d3e53eefec1835e5a0b81a6dd9e822c19fd3"
+    },
+    "canine_limb/__init__.py": {
+      "bytes": 63,
+      "sha256": "82e0a35cd9ba94cfd272598a549a6fd1ea0683cb9145cf009d0650ca67fc238f"
+    },
+    "canine_limb/__main__.py": {
+      "bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "canine_limb/cli.py": {
+      "bytes": 6125,
+      "sha256": "06301186222197bd27e7301c028130034d4e2be1aac943b95eab56b74dade316"
+    },
+    "canine_limb/evaluation.py": {
+      "bytes": 16720,
+      "sha256": "3bee5717fe53b17a74f8219398ef4ec0b111312224e7981baae9c163ca4f8928"
+    },
+    "canine_limb/gait_features.py": {
+      "bytes": 7313,
+      "sha256": "d9e777590e757eeacf6136272d250f68bc054eecc388008ba00855289db4b5a3"
+    },
+    "canine_limb/model_versions.py": {
+      "bytes": 1505,
+      "sha256": "3de2b22c338ec3cb79714ee5ecc5df92b14ef164b4074028d31fbeb599ddca55"
+    },
+    "canine_limb/models.py": {
+      "bytes": 5604,
+      "sha256": "97e045b500d10157d4dbda35694181429291009e7b53a0a8bf9855538f021766"
+    },
+    "canine_limb/models/MMPose-LICENSE.txt": {
+      "bytes": 11400,
+      "sha256": "aa2c6f3408169b96e5547c875deb481c91502514c1885fa0acb4b596c8909cb9"
+    },
+    "canine_limb/models/README.md": {
+      "bytes": 2484,
+      "sha256": "b9946cf6d5c9fb1f43bdaa8b37cbe87ae1bfab38b5c291b889b45cfa5bc58665"
+    },
+    "canine_limb/models/YOLOX-LICENSE.txt": {
+      "bytes": 11371,
+      "sha256": "0ec3668d3274bcf29e8a29e9576d5a2cd96fc78d3c5bec4387355a796e5d9088"
+    },
+    "canine_limb/models/deploy.json": {
+      "bytes": 356,
+      "sha256": "42cdb5a0b67478b5650aa499a9c2ba7f852d5c168e1b482c330b57f4cc2c324e"
+    },
+    "canine_limb/models/detail.json": {
+      "bytes": 1247,
+      "sha256": "ebe2067ba9f09ccfaf7584b4c8a6976638d167e700a1560dd70ee2c8bbeeed18"
+    },
+    "canine_limb/models/pipeline.json": {
+      "bytes": 3648,
+      "sha256": "86e6ee3d71e713abc454e44359e4c44a77da4514bcbff69307f7623239e9dc41"
+    },
+    "canine_limb/models/rtmpose_ap10k.onnx": {
+      "bytes": 54478120,
+      "sha256": "1cfd1c86e0d9e5d5f95178bcd95ee9a4e8386a624cd3c57519f27ff58cac7f28"
+    },
+    "canine_limb/models/yolox_tiny.onnx": {
+      "bytes": 20219662,
+      "sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7"
+    },
+    "canine_limb/pipeline.py": {
+      "bytes": 13394,
+      "sha256": "55a00835d7cd3d4611b9480eb0759f3128859ad05be8235e2753eae5457df2bf"
+    },
+    "canine_limb/runtime.py": {
+      "bytes": 9791,
+      "sha256": "9e11d2dec552d12d0436ebec3cdf2704aa0e3df085ba9b85dc0d220ac31a41dc"
+    },
+    "canine_limb/schema.py": {
+      "bytes": 661,
+      "sha256": "2602f14669e8426748603a513a435a0ca1e562e6c6cfb13d6f4fdad6f5619b87"
+    },
+    "canine_limb/tracking.py": {
+      "bytes": 1833,
+      "sha256": "ae75975d5af2408d8210405ec07aefa62f99d257f6222f286b05034cd873d604"
+    },
+    "canine_limb/training.py": {
+      "bytes": 17975,
+      "sha256": "5e5d2f22fe02985eebb3428b24c102f1edb13d510849dffff85134001e016d37"
+    },
+    "canine_limb/training_video.py": {
+      "bytes": 10917,
+      "sha256": "ee1753a94bca4c994c21f8c5dfb7d7178fe91945ac274f8de9d1463d5a59156e"
+    },
+    "canine_limb/web.py": {
+      "bytes": 14946,
+      "sha256": "c7b648f05867fd500ce3eb7911e9fc2ada6bcccee50c684e8e40041f5d475489"
+    },
+    "canine_limb/web_static/app.js": {
+      "bytes": 9681,
+      "sha256": "97c094868319bcb00af76f373ac6560cfb8d73084e4f12f68362f4c297f3e6f1"
+    },
+    "canine_limb/web_static/setup.js": {
+      "bytes": 2676,
+      "sha256": "20f45980deec3b4a329ffaec54eda0b7a55d15870da75d98c70f41872d0b2a27"
+    },
+    "canine_limb/web_static/style.css": {
+      "bytes": 9402,
+      "sha256": "3782632f89ac87959090f4ddb64112c717b2f12f835e1fc6d450fec2b6c1acd9"
+    },
+    "canine_limb/web_templates/index.html": {
+      "bytes": 4397,
+      "sha256": "7d8a123f8556eeb03adc47c14f2bb927746db6e657c22792785cf0266db15bc3"
+    },
+    "canine_limb/web_templates/setup.html": {
+      "bytes": 3727,
+      "sha256": "4cc317d1bc236c2955ae852fcc55901fd0c425a4c51adfd7da3637bef7c36ced"
+    },
+    "dane_treningowe/chory/dog.mp4": {
+      "bytes": 3461981,
+      "sha256": "0d6bc62dc40f37ceef1c6416d19a875c79b9c0ddb10cc0a928104eacb19105af"
+    },
+    "dane_treningowe/zdrowy/kundi -fast walk.mp4": {
+      "bytes": 7946358,
+      "sha256": "02820308279793cebd23e9f58bf323676a836f1ed9912c3066be420a229addf9"
+    },
+    "dane_treningowe/zdrowy/owi-walk.mp4": {
+      "bytes": 7122830,
+      "sha256": "7b956bc480b2b07b06f3ca9dfdb38938f3cf5ed5904c9e6928362b93b4e1e2b0"
+    },
+    "dane_treningowe/zdrowy/szpi-walk.mp4": {
+      "bytes": 5205578,
+      "sha256": "533dbd6e8dd7dab1de732966079b95ccc63b5f797546eadc406195d76c274307"
+    },
+    "dane_treningowe/zdrowy/vecteezy_desert-canid-running-in-dry-landscape-under-sunlight_72830727.mp4": {
+      "bytes": 5180509,
+      "sha256": "e5da8a9f0dc5e47f7aefa3db96b1fbaf47ecb3acbec288a35dc36b9d4ba5493a"
+    },
+    "download_models.py": {
+      "bytes": 8634,
+      "sha256": "d5865623b13570fa488aad4c43e9c0c516bf967cef0249c18d3b9f1f2734f833"
+    },
+    "evaluate_gait.py": {
+      "bytes": 186,
+      "sha256": "deb62d6f556d013144397d62461f7f1157f9226dd639c174ed17f1ef5d9cf832"
+    },
+    "launcher.py": {
+      "bytes": 21935,
+      "sha256": "2ce90bf1e12e4d29ef8bd165cf5c5c5187b3a680c3727002a66d42901f625c4c"
+    },
+    "model/model_V001/data/chory/6d494036251ff18a/front.csv": {
+      "bytes": 78813,
+      "sha256": "896a1f38c737975c5a8939f2943a611a5487b7017b83a2669d83d3b7530a0420"
+    },
+    "model/model_V001/data/chory/6d494036251ff18a/hind.csv": {
+      "bytes": 77201,
+      "sha256": "55a55355bf91f5f80bbfd8227077e94041a3bb044d1dd5b31b0c5d77f65c9946"
+    },
+    "model/model_V001/data/chory/6d494036251ff18a/normalization.json": {
+      "bytes": 787,
+      "sha256": "b829f1a2fc34f53bdb9e9ac90358b69b9f336534ba24d0db70a1a7c37f903b83"
+    },
+    "model/model_V001/data/chory/6d494036251ff18a/normalized.mp4": {
+      "bytes": 4579278,
+      "sha256": "e8d5a0d656c63e9583aeea1cfa2ae57fde2934f5f8f43db590687fd6aa66c99e"
+    },
+    "model/model_V001/data/chory/6d494036251ff18a/tracking.mp4": {
+      "bytes": 6226605,
+      "sha256": "8e86dec05093e0f800c7c2434eaf6169dd06a7eafd611eaf6a1f011017597e30"
+    },
+    "model/model_V001/data/zdrowy/269de12acd350c32/front.csv": {
+      "bytes": 62367,
+      "sha256": "735d7f37b72816ca3e037dd86ea123d0221ef5ca646a05cc4047aeed56e87514"
+    },
+    "model/model_V001/data/zdrowy/269de12acd350c32/hind.csv": {
+      "bytes": 61200,
+      "sha256": "df7b7919e13aab8738bf1171afd30adea2cbc7b103b4cee852afa649535d9ce4"
+    },
+    "model/model_V001/data/zdrowy/269de12acd350c32/normalization.json": {
+      "bytes": 774,
+      "sha256": "8d040f04bfbe5553da484cc39687653dc2d848105c6a689757014c400732d206"
+    },
+    "model/model_V001/data/zdrowy/269de12acd350c32/normalized.mp4": {
+      "bytes": 6228984,
+      "sha256": "05dd9497d79a458de45e14347e5b51aa60efe8f06efafb62c4df17cc0aac6ab9"
+    },
+    "model/model_V001/data/zdrowy/269de12acd350c32/tracking.mp4": {
+      "bytes": 7229203,
+      "sha256": "7a26afda36b2ae7a2f30f332ba5854bce48fa1272fa6b268abc0ee24b6f0f8de"
+    },
+    "model/model_V001/data/zdrowy/2e30ed5776a85201/front.csv": {
+      "bytes": 75475,
+      "sha256": "c655ae81c58d824b891972e7471a38d6031f729d4b356ff4763ee9dbf020f8ae"
+    },
+    "model/model_V001/data/zdrowy/2e30ed5776a85201/hind.csv": {
+      "bytes": 73941,
+      "sha256": "4c6f8dd7a03f772ec14633eeb4e25d75409165093def43f3e305b693a2d3c77c"
+    },
+    "model/model_V001/data/zdrowy/2e30ed5776a85201/normalization.json": {
+      "bytes": 774,
+      "sha256": "8fd89d80a1d7d71feeb2262cddd45cadc1663ffccb4a39a7775bfda55d440390"
+    },
+    "model/model_V001/data/zdrowy/2e30ed5776a85201/normalized.mp4": {
+      "bytes": 2671610,
+      "sha256": "7eb46791ab4641b4d649656fcc390b0e846a5f45d1e25c8964832cb1ec603a99"
+    },
+    "model/model_V001/data/zdrowy/2e30ed5776a85201/tracking.mp4": {
+      "bytes": 3731014,
+      "sha256": "e9ae89fb62a1afb1aab024988b0295c13f86fcabce3337583242d79af3552c98"
+    },
+    "model/model_V001/data/zdrowy/816d9bf53ce21cb5/front.csv": {
+      "bytes": 248954,
+      "sha256": "d804b818b78fbedb45c217c4438ea5c58e8e1f12919d8233613a28444215007f"
+    },
+    "model/model_V001/data/zdrowy/816d9bf53ce21cb5/hind.csv": {
+      "bytes": 244173,
+      "sha256": "9e3a5ac3df4ad600f3d1fab74d72282337c78b9f45ef44e74fa665b705b9abe3"
+    },
+    "model/model_V001/data/zdrowy/816d9bf53ce21cb5/normalization.json": {
+      "bytes": 774,
+      "sha256": "43f30b196e4f9874915c73e7a23e5b4fe972f843bff8877d1346c79579188089"
+    },
+    "model/model_V001/data/zdrowy/816d9bf53ce21cb5/normalized.mp4": {
+      "bytes": 4974682,
+      "sha256": "1686c49f6b28cf70cdc47ac7462bf5e56246bb208965feda7bc019ba02a1060a"
+    },
+    "model/model_V001/data/zdrowy/816d9bf53ce21cb5/tracking.mp4": {
+      "bytes": 7583928,
+      "sha256": "62f268e067355420f848c5760a89fa2be4527ac01f5346721115115664a63773"
+    },
+    "model/model_V001/dataset_manifest.json": {
+      "bytes": 1585,
+      "sha256": "5c8c1c1a9c1f37eeae7015a306686390941d2bb5067ceaa2f98fc44072288026"
+    },
+    "model/model_V001/front_model.joblib": {
+      "bytes": 14936,
+      "sha256": "b7be06136d133e9938c1b39074ca1fdb57b0a166c3bc0eab92747fa72a04db29"
+    },
+    "model/model_V001/hind_model.joblib": {
+      "bytes": 12980,
+      "sha256": "6e063daf2d949e9d2339c140cefbad0b759d5fd4c78bf6b59c233129587e8469"
+    },
+    "model/model_V001/metadata.json": {
+      "bytes": 3474,
+      "sha256": "3c154d53be2001f2fbb027151b2eed88fd0e73625d49e039e0ad0623fbb48354"
+    },
+    "model/model_V001/training_features.csv": {
+      "bytes": 37516,
+      "sha256": "e8c9610e384277c873eac35e4d0d8dc32c464c53842191482cde3a77d89493ed"
+    },
+    "model/model_V001/validation_predictions.csv": {
+      "bytes": 75,
+      "sha256": "958f97c45cafeb8409937b030238b3ccca24509a6a3276e4971727004bef657d"
+    },
+    "models/README.md": {
+      "bytes": 1876,
+      "sha256": "bd6ad902c84159fd1034a6b7fb1fb69bba9d6bed8345fd677c0e6bc9ae933923"
+    },
+    "models/model__001/front_model.joblib": {
+      "bytes": 14936,
+      "sha256": "b7be06136d133e9938c1b39074ca1fdb57b0a166c3bc0eab92747fa72a04db29"
+    },
+    "models/model__001/hind_model.joblib": {
+      "bytes": 12980,
+      "sha256": "6e063daf2d949e9d2339c140cefbad0b759d5fd4c78bf6b59c233129587e8469"
+    },
+    "models/model__001/metadata.json": {
+      "bytes": 3474,
+      "sha256": "3c154d53be2001f2fbb027151b2eed88fd0e73625d49e039e0ad0623fbb48354"
+    },
+    "pyproject.toml": {
+      "bytes": 1396,
+      "sha256": "32540797de9a4d5fa6b685d7e60db3e7fd6dcfb7596615d00d9b322c73cd988a"
+    },
+    "setup_env.py": {
+      "bytes": 4800,
+      "sha256": "09ef2c6ce6bdfb3d93e0a13afea0b35b2720bd548d53c1008e21276602af2521"
+    },
+    "test-vid/doggi-walk-01.mp4": {
+      "bytes": 3423949,
+      "sha256": "288e09e0f77d55b2637451f10d1640fa5ad020c613dcbd995452e6c27506da88"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/raport.html": {
+      "bytes": 2985,
+      "sha256": "2fde77472a5884dc2ed46c23f18b6ad9f8ebc921d76d3470fd57c24ca31fb00f"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/tracking/front.csv": {
+      "bytes": 59102,
+      "sha256": "6861b41656fe8207524afcc2c120c046384b42bda9f2aca62dd6f8dd9dad861d"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/tracking/hind.csv": {
+      "bytes": 57912,
+      "sha256": "80a82c643e8fe32dd57e9d92364bc1aa48e69137f40147135701d1a61a208982"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/tracking/normalization.json": {
+      "bytes": 774,
+      "sha256": "0273e63a45cb65ff77008e89a7cca62f8ef10622ed7be5e19ba53f460b20e732"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/tracking/normalized.mp4": {
+      "bytes": 4933090,
+      "sha256": "ef5fd1f1c63f781ec545621a779befd1f536286bc11361693e83d36c6c7a934a"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/tracking/tracking.mp4": {
+      "bytes": 5652624,
+      "sha256": "c94199d04828bf3db5739d7532cb97bfca3b93bf52d4b8c93852777aa3afacdd"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/wyniki.csv": {
+      "bytes": 253,
+      "sha256": "678fd4bc958accad26084090dc995493e609d369334b8a135a5a26ccfb67ce2a"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/wyniki.json": {
+      "bytes": 2867,
+      "sha256": "6d77bf11c2dd73bcd8e63d9412c13d74b11066ae1be71785358d93e60286827d"
+    },
+    "test-vid/doggi-walk-01_ocena/ocena_20261125_110421_77ed717d/wyniki_okien.csv": {
+      "bytes": 146,
+      "sha256": "9096766a623f7120b632a06ada1627a429d5b72a7bf530a852406a54847679a3"
+    },
+    "tests/conftest.py": {
+      "bytes": 1848,
+      "sha256": "0c9fae494502c5018e410529b8d041e5262968e4fb112af8c776f64b16b6d788"
+    },
+    "tests/data/synthetic_walk.mp4": {
+      "bytes": 470606,
+      "sha256": "d6dfb78a2c55fe72f0d6246cb7d82aa9d561bd32ee0bc1268b2e969ac49e99e1"
+    },
+    "tests/test_cuda_loading.py": {
+      "bytes": 5777,
+      "sha256": "5ad5f0f4f390af969b62c1fcf86bd4e18bac17b8f6dbd55f11363062c7eaba4e"
+    },
+    "tests/test_evaluation.py": {
+      "bytes": 9836,
+      "sha256": "a7c1f88d6db30a138142f82346e1832dcbdb8a8286647292189b0cc89b200422"
+    },
+    "tests/test_geometry.py": {
+      "bytes": 4657,
+      "sha256": "30ec0c2ec2dccfc7481b5c051a2dbb353f4519e6be8c411bd72f5e1182d43a3b"
+    },
+    "tests/test_limb_selection.py": {
+      "bytes": 1285,
+      "sha256": "795968b4387ef189c47c3936b7390a1913d9de5f005025dffe861e4afdc76e12"
+    },
+    "tests/test_pipeline.py": {
+      "bytes": 7276,
+      "sha256": "77d1dcad5bbdf4b3949fdcf6662a9a215605bd8529a11481d4f7666344a85feb"
+    },
+    "tests/test_real_models_and_cli.py": {
+      "bytes": 3026,
+      "sha256": "20009bcddf4dee44b7f27a6d69ba3f83b8c11ee429f7591d518f78cda61697e9"
+    },
+    "tests/test_runtime.py": {
+      "bytes": 4701,
+      "sha256": "c28df20793b69e7b71cbefd1b56e4b89417d0fb55bc25f39425d598e2e1e246d"
+    },
+    "tests/test_setup_env.py": {
+      "bytes": 5255,
+      "sha256": "552271182c4cc96e562948fb38f64e503a37950bbe12f4af9d67225838a01882"
+    },
+    "tests/test_training.py": {
+      "bytes": 14136,
+      "sha256": "4771ae6451fcab40103ea29a436a4578bdd8e0c34f1d7c849117d4c807044b46"
+    },
+    "tests/test_web.py": {
+      "bytes": 9108,
+      "sha256": "d15e344cc3879244938ea6e1acf849e5c25c07309eb2bcab065a963cc8d2d586"
+    },
+    "tests/test_web_setup.py": {
+      "bytes": 3598,
+      "sha256": "14492f0ca374696540bcdbe33538ccfe03b03d026396e51ecc410187e302cd10"
+    },
+    "track_limb.py": {
+      "bytes": 159,
+      "sha256": "c1a1117c425292127e3eeee6c5a1e4045b509fddbf711a3696aa493916e9263a"
+    },
+    "train_gait.py": {
+      "bytes": 187,
+      "sha256": "9bebacde77826c94cdeefd5e34c772fc366f73f1d7e1ff9acfdb12998bf4be5e"
+    },
+    "web_app.py": {
+      "bytes": 11147,
+      "sha256": "d19a48f34a59ee151f69f8813e0641fe6e4ec61a279eb49a38670609c63d887c"
+    }
+  }
+}

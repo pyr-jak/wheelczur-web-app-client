@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wheelczur — analiza ruchu</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/" aria-label="Wheelczur, strona główna"><span class="brand-icon">W</span> Wheelczur<span class="brand-sub">Analiza ruchu</span></a><a href="{{ setup_url }}" target="_blank" rel="noopener" class="button secondary small">Konfiguracja</a></header>
+<main>
+  <section class="intro"><p class="eyebrow">OD NAGRANIA DO WYNIKU</p><h1>Zobacz ruch.<br><span>Poznaj wynik modelu.</span></h1><p class="lead">Prześlij film psa z boku. Otrzymasz nagranie ze śledzeniem kończyn i osobne wyniki dla przedniej oraz tylnej łapy.</p></section>
+  <div class="system-line"><span class="status-dot" id="status-dot"></span><span id="system-status" role="status">Sprawdzanie gotowości…</span><span class="pill" id="model-name">Model —</span><span class="pill" id="device-name">CPU</span></div>
+  <div class="notice error" id="setup-error" role="alert" hidden></div>
+  <section class="panel upload-panel" aria-labelledby="upload-title">
+    <div class="section-heading"><span class="step">01</span><div><h2 id="upload-title">Dodaj nagranie</h2><p>Jeden pies, widok z boku, ruch w jednym kierunku.</p></div></div>
+    <form id="upload-form">
+      <label id="drop-zone" class="drop-zone" for="video-input"><span class="upload-icon" aria-hidden="true">↑</span><strong id="file-title">Przeciągnij film tutaj</strong><span id="file-detail">lub kliknij, aby wybrać z dysku</span><span class="format" id="upload-limit">MP4 · do 500 MB</span><input id="video-input" type="file" name="video" accept=".mp4,video/mp4"></label>
+      <div class="form-bottom"><p class="muted">Wybieramy automatycznie najnowszy dołączony model.</p><button id="submit-button" class="button primary" type="submit" disabled>Analizuj nagranie <span aria-hidden="true">↗</span></button></div>
+    </form>
+    <div class="notice error" id="upload-error" role="alert" hidden></div>
+  </section>
+  <section class="panel progress-panel" id="progress-panel" aria-labelledby="progress-title" hidden><div class="section-heading"><span class="spinner" aria-hidden="true"></span><div><h2 id="progress-title">Analiza nagrania</h2><p id="progress-file"></p></div><strong id="progress-number">0%</strong></div><progress id="progress-bar" value="0" max="100" aria-label="Postęp analizy"></progress><p id="progress-message" role="status" aria-live="polite">Oczekiwanie…</p><button class="text-button" id="retry-status" hidden>Sprawdź ponownie</button></section>
+  <section id="results" aria-labelledby="results-title" hidden>
+    <div class="results-heading"><div><p class="eyebrow">ANALIZA ZAKOŃCZONA</p><h2 id="results-title">Wyniki nagrania</h2><p id="result-meta" class="muted"></p></div><button id="new-analysis" class="button secondary">Nowe nagranie</button></div>
+    <p class="agreement" id="agreement"></p>
+    <div class="results-grid"><article class="panel video-panel"><div class="section-heading"><span class="step">02</span><div><h3>Śledzenie kończyn</h3><p>Sprawdź punkty na przedniej i tylnej łapie.</p></div></div><video id="tracking-video" controls playsinline preload="metadata" aria-label="Film ze śledzeniem kończyn"></video><p class="muted" id="video-fallback" hidden>Podgląd jest niedostępny w tej przeglądarce. Pobierz film poniżej.</p><a id="download-video" class="button secondary full" download>Pobierz film z trackingiem ↓</a></article><div id="prediction-cards" class="prediction-cards"></div></div>
+    <div class="notice" id="score-note"></div>
+    <div class="panel downloads"><div><h3>Pełne wyniki</h3><p class="muted">Raport oraz dane do dalszej analizy.</p></div><div class="download-links"><a id="download-report" target="_blank" rel="noopener">Raport ↗</a><a id="download-csv" download>CSV ↓</a><a id="download-json" download>JSON ↓</a><a id="download-windows" download>Okna ruchu ↓</a></div></div>
+  </section>
+  <footer><span>Wheelczur · analiza chodu psa</span><span>Wyniki są dostępne przez 24 godziny. Pobierz pliki, które chcesz zachować.</span></footer>
+</main>
+</body>
+</html>

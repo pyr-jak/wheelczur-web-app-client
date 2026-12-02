@@ -1,0 +1,138 @@
+{
+  "accepted": [
+    {
+      "source_id": "zdrowy/doggi-walk-01.mp4",
+      "group_id": "video:zdrowy/doggi-walk-01.mp4",
+      "label": "zdrowy",
+      "clip_id": "1f3f5ef09e5015f2",
+      "output_dir": "data/zdrowy/1f3f5ef09e5015f2",
+      "frames": 114,
+      "valid_frames": {
+        "front": 114,
+        "hind": 114
+      }
+    },
+    {
+      "source_id": "zdrowy/doggi-walk-02.mp4",
+      "group_id": "video:zdrowy/doggi-walk-02.mp4",
+      "label": "zdrowy",
+      "clip_id": "82ad63fdc3e664da",
+      "output_dir": "data/zdrowy/82ad63fdc3e664da",
+      "frames": 152,
+      "valid_frames": {
+        "front": 148,
+        "hind": 148
+      }
+    },
+    {
+      "source_id": "zdrowy/doggo-walk-01.mp4",
+      "group_id": "video:zdrowy/doggo-walk-01.mp4",
+      "label": "zdrowy",
+      "clip_id": "f1c8bbfacbdc0fed",
+      "output_dir": "data/zdrowy/f1c8bbfacbdc0fed",
+      "frames": 243,
+      "valid_frames": {
+        "front": 243,
+        "hind": 243
+      }
+    },
+    {
+      "source_id": "zdrowy/doggo-walk-02.mp4",
+      "group_id": "video:zdrowy/doggo-walk-02.mp4",
+      "label": "zdrowy",
+      "clip_id": "abb0310e207b3f55",
+      "output_dir": "data/zdrowy/abb0310e207b3f55",
+      "frames": 319,
+      "valid_frames": {
+        "front": 319,
+        "hind": 319
+      }
+    },
+    {
+      "source_id": "zdrowy/guide-dog-walking-close-to-his-blind-owner-and-helping-him-to-cross-a-street-o-SBV-352640508-preview.mp4",
+      "group_id": "video:zdrowy/guide-dog-walking-close-to-his-blind-owner-and-helping-him-to-cross-a-street-o-SBV-352640508-preview.mp4",
+      "label": "zdrowy",
+      "clip_id": "27c0f5e484e602f5",
+      "output_dir": "data/zdrowy/27c0f5e484e602f5",
+      "frames": 681,
+      "valid_frames": {
+        "front": 455,
+        "hind": 499
+      }
+    },
+    {
+      "source_id": "zdrowy/kundi -fast walk.mp4",
+      "group_id": "video:zdrowy/kundi -fast walk.mp4",
+      "label": "zdrowy",
+      "clip_id": "2e30ed5776a85201",
+      "output_dir": "data/zdrowy/2e30ed5776a85201",
+      "frames": 147,
+      "valid_frames": {
+        "front": 147,
+        "hind": 147
+      }
+    },
+    {
+      "source_id": "zdrowy/owi-walk.mp4",
+      "group_id": "video:zdrowy/owi-walk.mp4",
+      "label": "zdrowy",
+      "clip_id": "269de12acd350c32",
+      "output_dir": "data/zdrowy/269de12acd350c32",
+      "frames": 121,
+      "valid_frames": {
+        "front": 121,
+        "hind": 121
+      }
+    },
+    {
+      "source_id": "zdrowy/puddle-fast-walk.mp4",
+      "group_id": "video:zdrowy/puddle-fast-walk.mp4",
+      "label": "zdrowy",
+      "clip_id": "e7a826a0abd00aee",
+      "output_dir": "data/zdrowy/e7a826a0abd00aee",
+      "frames": 267,
+      "valid_frames": {
+        "front": 247,
+        "hind": 246
+      }
+    },
+    {
+      "source_id": "zdrowy/vecteezy_desert-canid-running-in-dry-landscape-under-sunlight_72830727.mp4",
+      "group_id": "video:zdrowy/vecteezy_desert-canid-running-in-dry-landscape-under-sunlight_72830727.mp4",
+      "label": "zdrowy",
+      "clip_id": "816d9bf53ce21cb5",
+      "output_dir": "data/zdrowy/816d9bf53ce21cb5",
+      "frames": 480,
+      "valid_frames": {
+        "front": 480,
+        "hind": 480
+      }
+    },
+    {
+      "source_id": "chory/dog.mp4",
+      "group_id": "video:chory/dog.mp4",
+      "label": "chory",
+      "clip_id": "6d494036251ff18a",
+      "output_dir": "data/chory/6d494036251ff18a",
+      "frames": 151,
+      "valid_frames": {
+        "front": 151,
+        "hind": 151
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "source_id": "zdrowy/full-shot-of-jack-russell-terrier-dog-walking-along-sandy-beach-by-ocean-enjoy-SBV-349385507-preview.mp4",
+      "reason": "Brak ciągłego, wiarygodnego okna ruchu front w C:\\Users\\Kuba\\Desktop\\wheelczur\\Wheelczur-Trainer\\model\\.training-qitn_b70\\version\\data\\zdrowy\\5bd3110418c28836\\front.csv."
+    },
+    {
+      "source_id": "zdrowy/kudi-walk.mp4",
+      "reason": "Za mało pewnych klatek front: 25/51. Potrzebny jest wyraźny widok obu kończyn od strony kamery."
+    },
+    {
+      "source_id": "zdrowy/szpi-walk.mp4",
+      "reason": "Za mało pewnych klatek front: 29/96. Potrzebny jest wyraźny widok obu kończyn od strony kamery."
+    }
+  ]
+}
